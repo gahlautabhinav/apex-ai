@@ -10,3 +10,4 @@ claude-resume.txt
 CLAUDE.md
 pine-paste-test.md
 strategies/.venv/
+__pycache__/
