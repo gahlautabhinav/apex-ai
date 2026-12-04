@@ -5,3 +5,8 @@ dist/
 .superpowers/
 # stray Claude session artifact
 claude-resume.txt
+
+# local-only agent context + manual test notes
+CLAUDE.md
+pine-paste-test.md
+strategies/.venv/
